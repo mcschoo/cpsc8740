@@ -1,3 +1,3 @@
 import os # needed later
 
-OPEN_AI_API_KEY = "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"
+OPEN_AI_API_KEY = ""
